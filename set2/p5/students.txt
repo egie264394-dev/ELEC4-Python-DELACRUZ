@@ -1,0 +1,5 @@
+2026-001,Juan Dela Cruz,BSIT - IV-A,89.5
+2026-002,Maria Santos,BSIT - IV-A,92.25
+2026-003,Pedro Reyes,BSIT - IV-A,85.75
+2026-004,Ana Garcia Cruz,BSIT - IV-B,91.25
+2026-005,Carlo Mendoza,BSIT - IV-A,90.5
